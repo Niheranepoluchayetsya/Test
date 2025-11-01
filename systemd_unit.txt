@@ -1,0 +1,10 @@
+[Unit]
+Description=Run monitor script once at boot
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=/home/eladr/Test/test.sh test
+
+[Install]
+WantedBy=multi-user.target
